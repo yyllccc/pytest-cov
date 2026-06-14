@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -m sphinx -b html docs/ docs/_build/html)",
+      "Bash(python:*)"
+    ]
+  }
+}

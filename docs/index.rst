@@ -16,6 +16,7 @@ Contents:
     tox
     plugins
     markers-fixtures
+    quality-gates
     changelog
     authors
     releasing
