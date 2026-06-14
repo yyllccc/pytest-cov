@@ -9,6 +9,7 @@ Contents:
     readme
     config
     reporting
+    quality-gates
     debuggers
     xdist
     subprocess-support

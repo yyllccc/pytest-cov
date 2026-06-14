@@ -9,3 +9,7 @@ kwargs
 callstack
 Changelog
 Indices
+Codecov
+Cobertura
+diff
+subcommand

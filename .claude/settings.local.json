@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(python -c \"import sphinx; print\\(''''sphinx'''', sphinx.__version__\\)\")",
+      "Bash(python -c \"import diff_cover; print\\(''''diff_cover present''''\\)\")",
+      "Bash(python -m coverage --version)"
+    ]
+  }
+}
